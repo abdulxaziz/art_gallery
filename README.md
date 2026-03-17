@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 🎨 Olivia Wilson — Art Gallery Website
 ### Full-Stack PHP + MySQL Painting Gallery
 
@@ -143,3 +144,6 @@ You can register new user accounts from the Login page.
 - AJAX calls go to `cart_action.php` and return JSON
 - All SQL uses `real_escape_string()` for basic injection prevention
 - Images stored in `uploads/` folder with timestamped filenames
+=======
+# ART-_GALLERY
+>>>>>>> 29c64b7ff30a7e81861237d934c2985990406a50
